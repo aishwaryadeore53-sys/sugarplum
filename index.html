@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Sugarplum ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, black, #1a0000);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Main Heading */
+h1 {
+    color: red;
+    margin-top: 50px;
+    font-size: 40px;
+    text-shadow: 0 0 15px red;
+}
+
+p {
+    font-size: 20px;
+    padding: 0 20px;
+}
+
+/* Romantic Button */
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 0 15px red;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: black;
+    box-shadow: 0 0 25px red;
+}
+
+/* Hidden Message */
+#hiddenMessage {
+    display: none;
+    margin-top: 20px;
+    font-size: 22px;
+    color: pink;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: red;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday My Sugarplum ❤️</h1>
+
+<p>
+This is our first birthday together…  
+and already you mean more to me than you know.  
+Thank you for loving me the way you do.
+</p>
+
+<p>
+You walked into my life just one month ago,  
+and somehow made it brighter, warmer, and softer.  
+I’m so lucky you’re mine.
+I loveee you so muchhh 
+</p>
+
+<button onclick="showMessage()">Click if you love me ❤️</button>
+
+<div id="hiddenMessage">
+    Surpriseeee 🥺💖  
+    No matter where we are,  
+    I’m always choosing you.  
+    Happy Birthday my favorite person ❤️❤️❤️
+ My Love,
+    I know we’re not celebrating your birthday together this year, and that hurts my heart a little. I wish 
+    I could be there to see your smile in person, to hug you tight, and make your day as special as you truly deserve. But even though there are miles between us, my love for you has never felt closer.
+    Yes, we fight sometimes. We misunderstand each other. We get stubborn. But at the end of every argument, we still choose each other. 
+    We still care. We still love. And that’s what truly matters. Not every relationship survives distance and disagreements — but ours does, because what we have is real.
+    I pray that one day all this distance will just be a memory, and we’ll look back at these days while holding hands as husband and wife, proud of how strong we stayed for each other.
+    I don’t just see you as my present — I see you in my future too.
+    I tried to do something special for you. It may not be perfect, and this message may be long, but my feelings for you are even bigger than these words.
+    You mean more to me than I can ever explain. You’re not just my boyfriend… you are my comfort, my peace, my safe place. You are my home.
+ My sitaphal 🍈❤️
+      Thank you for loving me the way you do. Thank you for staying. Thank you for choosing me every single day.
+      I miss you more than words can say.
+      I love you endlessly, my baby.
+Always yours. ❤️
+    Every fight, every misunderstanding, every moment of waiting… it’s all worth it, because at the end of the day, I still get to call you mine.
+    I may not be able to give you a hug today, so I’m sending you all my love wrapped carefully in these words — keep it safe until the day I can hold you in my arms myself. ❤️
+    
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMessage").style.display = "block";
+}
+
+/* Create Floating Hearts */
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
+
+
